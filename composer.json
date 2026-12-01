@@ -1,0 +1,22 @@
+{
+    "name": "jawadahmed91/laravel-scheduled-cleanup",
+    "description": "Bounded database cleanup with the Laravel scheduler",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "laravel/framework": "^13.0",
+        "ext-pdo_sqlite": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.0"
+    },
+    "autoload": {
+        "classmap": [
+            "PruneExpiredExports.php"
+        ]
+    },
+    "scripts": {
+        "test": "phpunit --bootstrap vendor/autoload.php PruneExpiredExportsTest.php"
+    }
+}
